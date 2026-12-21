@@ -150,17 +150,7 @@ function mostrarGracias(r, direccion){
 }
 
 /* ---------- panel de la anfitriona ---------- */
-const EJEMPLO = [
-  {nombre:'Juan', viene:'si', dieta:'todo', bebida:'Gin', conectar:true, wa:'5491155550101', ig:'juan.ok', canciones:['Tusa – Karol G']},
-  {nombre:'Cecilia', viene:'si', dieta:'vegetariano', acomp:'Nico', acompDieta:'todo', bebida:'Gin', conectar:true, ig:'ceci.lia', canciones:['Flowers – Miley Cyrus','Despechá – Rosalía']},
-  {nombre:'Lucía', viene:'si', dieta:'vegano', alergias:'Frutos secos', bebida:'Vino', conectar:true, wa:'5491155550102', canciones:['La Bachata – Manuel Turizo']},
-  {nombre:'Tomás', viene:'si', dieta:'todo', bebida:'Fernet', conectar:true, wa:'5491155550103', canciones:['Quevedo: Bzrp Music Sessions #52']},
-  {nombre:'Sofi', viene:'si', dieta:'sintacc', bebida:'Fernet', conectar:true, ig:'sofi.m', canciones:[]},
-  {nombre:'Agus', viene:'si', dieta:'todo', bebida:'Fernet', conectar:false, wa:'5491155550104', canciones:['Ojitos lindos – Bad Bunny']},
-  {nombre:'Martina', viene:'si', dieta:'todo', bebida:'Espumante', conectar:true, ig:'marti', canciones:['Die With A Smile – Lady Gaga, Bruno Mars']},
-  {nombre:'Pedro', viene:'no'},
-  {nombre:'Valen', viene:'no'}
-].map((r,i) => ({id:'ej'+i, ejemplo:true, ...r}));
+const EJEMPLO = [];  // sin invitados de ejemplo
 
 const nombres = l => l.length < 2 ? (l[0] || '') : l.slice(0,-1).join(', ') + ' y ' + l.at(-1);
 function mensaje(p, otros, bebida){
